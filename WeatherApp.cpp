@@ -4,6 +4,7 @@
 #include "WeatherApp.h"
 #include <iostream>
 #include <iomanip>
+#include <limits>
 #include <vector>
 #include <map>
 #include <functional>

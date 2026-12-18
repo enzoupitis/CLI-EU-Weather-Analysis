@@ -2,7 +2,8 @@
 #include "CSVReader.h"
 #include <iostream>
 #include <iomanip>
-#include <numeric> 
+#include <numeric>
+#include <algorithm>
 #include <map>
 #include <stdexcept>
 #include <set>

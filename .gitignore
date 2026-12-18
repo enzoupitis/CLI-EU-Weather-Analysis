@@ -1,0 +1,3 @@
+weatherapp
+*.o
+.DS_Store

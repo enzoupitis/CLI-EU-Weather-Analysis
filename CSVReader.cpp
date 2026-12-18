@@ -1,6 +1,7 @@
 #include "CSVReader.h"
 #include <iostream>
 #include <fstream>
+#include <iomanip>
 #include <functional>
 
 ////// CODE ADAPTED FROM MERKEL MAIN APPLICATION //////
